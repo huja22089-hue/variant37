@@ -4,18 +4,27 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Главная — Космос рядом · V37</title>
+  <title>Космос рядом — V37</title>
 
-  <!-- Настройки PWA -->
-  <link rel="manifest" href="./manifest.json">
+  <!-- Подключение PWA-манифеста -->
+  <link rel="manifest" href="./manifest.webmanifest:">
+
+  <!-- Цвет приложения -->
   <meta name="theme-color" content="#263d5b">
-  <meta name="description" content="Космос рядом — учебное приложение о звёздах и космосе">
 
-  <!-- Стили -->
+  <!-- Описание приложения -->
+  <meta name="description"
+        content="Космос рядом — учебное приложение о звёздах и космосе">
+
+  <!-- Иконка приложения -->
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+
+  <!-- Стили сайта -->
   <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
+
   <header>
     <p>Космос рядом · V37</p>
 
@@ -64,13 +73,19 @@
   <!-- Регистрация Service Worker -->
   <script>
     if ("serviceWorker" in navigator) {
-      window.addEventListener("load", () => {
+      window.addEventListener("load", function () {
         navigator.serviceWorker.register("./sw.js")
-          .then(registration => {
-            console.log("Service Worker зарегистрирован:", registration.scope);
+          .then(function (registration) {
+            console.log(
+              "Service Worker зарегистрирован:",
+              registration.scope
+            );
           })
-          .catch(error => {
-            console.error("Ошибка регистрации Service Worker:", error);
+          .catch(function (error) {
+            console.error(
+              "Ошибка регистрации Service Worker:",
+              error
+            );
           });
       });
     }
