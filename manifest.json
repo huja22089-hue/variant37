@@ -1,0 +1,12 @@
+{
+  "name": "Звёздное небо · V37",
+  "short_name": "Звёздное небо",
+  "description": "Космос рядом — учебное приложение о звёздах и космосе",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#263d5b",
+  "theme_color": "#263d5b",
+  "lang": "ru"
+}
